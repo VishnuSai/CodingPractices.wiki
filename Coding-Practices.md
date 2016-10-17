@@ -4,7 +4,7 @@ This wiki contains information regarding best coding practices for:
 
 1. Java    
 
-(https://github.com/VishnuSai/CodingPractices/wiki/Java-Coding-Standards)
+https://github.com/VishnuSai/CodingPractices/wiki/Java-Coding-Standards
 
 2. Javascript
 
